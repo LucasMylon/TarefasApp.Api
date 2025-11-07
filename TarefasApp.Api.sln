@@ -1,0 +1,42 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36310.24 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TarefasApp.Api", "TarefasApp.Api\TarefasApp.Api.csproj", "{43699AE7-A6C7-4527-A5F0-71919C4788BE}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TarefasApp.Domain", "TarefasApp.Domain\TarefasApp.Domain.csproj", "{95F12353-1276-429B-865B-F478AF9313D3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TarefasApp.Infra.Data", "TarefasApp.Infra.Data\TarefasApp.Infra.Data.csproj", "{5D4B9852-004C-4AC2-888B-D70790C90636}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Itens de Solução", "Itens de Solução", "{380A7511-A354-6D7A-0CC0-8FA1F1BA7B6C}"
+	ProjectSection(SolutionItems) = preProject
+		docker-compose.yml = docker-compose.yml
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{43699AE7-A6C7-4527-A5F0-71919C4788BE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{43699AE7-A6C7-4527-A5F0-71919C4788BE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{43699AE7-A6C7-4527-A5F0-71919C4788BE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{43699AE7-A6C7-4527-A5F0-71919C4788BE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{95F12353-1276-429B-865B-F478AF9313D3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{95F12353-1276-429B-865B-F478AF9313D3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{95F12353-1276-429B-865B-F478AF9313D3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{95F12353-1276-429B-865B-F478AF9313D3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5D4B9852-004C-4AC2-888B-D70790C90636}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5D4B9852-004C-4AC2-888B-D70790C90636}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5D4B9852-004C-4AC2-888B-D70790C90636}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5D4B9852-004C-4AC2-888B-D70790C90636}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {301F66C1-CD99-4067-A15D-CF49E85783A4}
+	EndGlobalSection
+EndGlobal
