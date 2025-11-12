@@ -1,7 +1,7 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
-VisualStudioVersion = 17.14.36310.24 d17.14
+VisualStudioVersion = 17.14.36310.24
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TarefasApp.Api", "TarefasApp.Api\TarefasApp.Api.csproj", "{43699AE7-A6C7-4527-A5F0-71919C4788BE}"
 EndProject
@@ -13,6 +13,8 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Itens de Solução", "Itens
 	ProjectSection(SolutionItems) = preProject
 		docker-compose.yml = docker-compose.yml
 	EndProjectSection
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TarefaApp.Teste", "TarefaApp.Teste\TarefaApp.Teste.csproj", "{453DA8E7-D734-4DA9-A897-A592639C7257}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -32,6 +34,10 @@ Global
 		{5D4B9852-004C-4AC2-888B-D70790C90636}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{5D4B9852-004C-4AC2-888B-D70790C90636}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{5D4B9852-004C-4AC2-888B-D70790C90636}.Release|Any CPU.Build.0 = Release|Any CPU
+		{453DA8E7-D734-4DA9-A897-A592639C7257}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{453DA8E7-D734-4DA9-A897-A592639C7257}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{453DA8E7-D734-4DA9-A897-A592639C7257}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{453DA8E7-D734-4DA9-A897-A592639C7257}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

@@ -8,7 +8,7 @@ using TarefasApp.Infra.Data.Mappings;
 
 namespace TarefasApp.Infra.Data.Contexts
 {
-    internal class DataContext : DbContext
+    public class DataContext : DbContext
     {
         override protected void OnConfiguring(DbContextOptionsBuilder optionsBuilder)
         {

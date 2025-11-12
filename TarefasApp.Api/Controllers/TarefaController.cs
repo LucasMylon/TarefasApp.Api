@@ -18,7 +18,7 @@ namespace TarefasApp.Api.Controllers
         }
 
         [HttpPost("Criar")]
-        public IActionResult Post([FromBody] TarefaRequest request)
+        public IActionResult Criar([FromBody] TarefaRequest request)
         {
             if (request == null) return BadRequest();
             var response = _tarefaService.AddTarefa(request);
